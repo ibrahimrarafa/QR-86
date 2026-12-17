@@ -9,6 +9,11 @@
   No libraries. No high-level language. Just TASM, DOS interrupts, VGA Mode 13h, and 9,074 lines of assembly.
 </p>
 
+## Project Video
+
+Watch the project explanation on YouTube: https://youtu.be/GZ2rnhstILw
+
+
 <p align="center">
   <img alt="Language: 8086 Assembly" src="https://img.shields.io/badge/Language-8086%20Assembly-6E4C13?style=for-the-badge">
   <img alt="Assembler: TASM" src="https://img.shields.io/badge/Assembler-TASM-00599C?style=for-the-badge">
@@ -160,3 +165,4 @@ The QR matrices were mirror-tested against a reference QR implementation across 
 | [QR86V6_INTRO_POSTER.png](QR86V6_INTRO_POSTER.png) | Project poster image shown at the top of this page. |
 
 > **Note:** If GitHub says "The contents of the file couldn't be loaded" on a commit page, that is only because the Assembly file is very large (9,074 lines) for the commit comparison view. The file itself is fine — open [QR86V6.ASM](QR86V6.ASM) directly from the file list to view all the code.
+## Project 
