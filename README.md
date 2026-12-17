@@ -148,3 +148,15 @@ The QR matrices were mirror-tested against a reference QR implementation across 
   <strong>QR-86</strong> — a complete QR Code generator in pure 8086 Assembly.<br>
   Mansoura University · Faculty of Computers and Information · CS214P Assembly Language
 </p>
+
+## Repository Files — Direct Links
+
+| File | What it is |
+|---|---|
+| [QR86V6.ASM](QR86V6.ASM) | The complete QR Code generator source code in pure 8086 Assembly (9,074 lines). Click the file name to read the code. |
+| [README.md](README.md) | This page: project explanation, team, and how to build and run it. |
+| [TEST_LOG.md](TEST_LOG.md) | Test results showing which inputs were tested and verified. |
+| [NAMES.TXT](NAMES.TXT) | Example input file for batch mode (one name per line). |
+| [QR86V6_INTRO_POSTER.png](QR86V6_INTRO_POSTER.png) | Project poster image shown at the top of this page. |
+
+> **Note:** If GitHub says "The contents of the file couldn't be loaded" on a commit page, that is only because the Assembly file is very large (9,074 lines) for the commit comparison view. The file itself is fine — open [QR86V6.ASM](QR86V6.ASM) directly from the file list to view all the code.
