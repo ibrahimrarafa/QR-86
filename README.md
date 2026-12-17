@@ -165,4 +165,3 @@ The QR matrices were mirror-tested against a reference QR implementation across 
 | [QR86V6_INTRO_POSTER.png](QR86V6_INTRO_POSTER.png) | Project poster image shown at the top of this page. |
 
 > **Note:** If GitHub says "The contents of the file couldn't be loaded" on a commit page, that is only because the Assembly file is very large (9,074 lines) for the commit comparison view. The file itself is fine — open [QR86V6.ASM](QR86V6.ASM) directly from the file list to view all the code.
-## Project 
